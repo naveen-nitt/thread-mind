@@ -10,9 +10,12 @@
     "format": "biome format --write"
   },
   "dependencies": {
+    "bootstrap": "^5.3.8",
+    "next": "16.0.1",
+    "openai": "^6.7.0",
     "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "next": "16.0.1"
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "19.2.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.0"
